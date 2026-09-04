@@ -1,0 +1,16 @@
+# IntelliJ
+.idea/
+*.iml
+*.iws
+out/
+
+# Compiled class files
+*.class
+
+# Build tool output
+target/
+build/
+
+# OS files
+.DS_Store
+Thumbs.db
